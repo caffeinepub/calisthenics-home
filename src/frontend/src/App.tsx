@@ -5,15 +5,19 @@ import type { Routine } from "./data/routines";
 import ActiveWorkout from "./views/ActiveWorkout";
 import Dashboard from "./views/Dashboard";
 import Exercises from "./views/Exercises";
+import Nutrition from "./views/Nutrition";
 import Progress from "./views/Progress";
 import Routines from "./views/Routines";
+import Skills from "./views/Skills";
 
 export type View =
   | "dashboard"
   | "exercises"
   | "routines"
   | "workout"
-  | "progress";
+  | "progress"
+  | "skills"
+  | "nutrition";
 
 export default function App() {
   const [view, setView] = useState<View>("dashboard");
@@ -42,6 +46,8 @@ export default function App() {
           <ActiveWorkout routine={activeRoutine} onEnd={endWorkout} />
         )}
         {view === "progress" && <Progress />}
+        {view === "skills" && <Skills />}
+        {view === "nutrition" && <Nutrition />}
       </main>
       <footer
         className="border-t border-[#2C3540] py-8 mt-16"

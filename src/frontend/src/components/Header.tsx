@@ -11,6 +11,8 @@ interface HeaderProps {
 const navLinks: { label: string; view: View }[] = [
   { label: "Exercises", view: "exercises" },
   { label: "Routines", view: "routines" },
+  { label: "Skills", view: "skills" },
+  { label: "Nutrition", view: "nutrition" },
   { label: "Timer", view: "workout" },
   { label: "Tracker", view: "progress" },
 ];

@@ -3,9 +3,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CALI-X | Calisthenics Home Workout</title>
+    <meta name="description" content="Bodyweight calisthenics workouts you can do anywhere at home. No equipment needed." />
+    <meta name="theme-color" content="#a3e635" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="CALI-X" />
+    <link rel="apple-touch-icon" href="/assets/generated/cali-x-icon.dim_512x512.png" />
+    <link rel="manifest" href="/manifest.json" />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js');
+        });
+      }
+    </script>
   </body>
 </html>

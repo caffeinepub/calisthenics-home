@@ -10,9 +10,9 @@ import Set "mo:core/Set";
 
 import AccessControl "authorization/access-control";
 import MixinAuthorization "authorization/MixinAuthorization";
-import Migration "migration";
 
-(with migration = Migration.run) actor {
+
+ actor {
   module WorkoutData {
     public func compare(w1 : WorkoutData, w2 : WorkoutData) : Order.Order {
       Int.compare(w2.completedAt, w1.completedAt);
